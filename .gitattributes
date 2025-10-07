@@ -1,2 +1,8 @@
+# Automatically normalize line endings for all text files
 * text=auto
+
+# Force Jupyter notebooks to always use LF line endings
 *.ipynb text eol=lf
+
+# Ensure consistent LF line endings for all files in the repository
+* text=auto eol=lf
